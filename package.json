@@ -28,7 +28,7 @@
   },
   "packageManager": "bun@1.5.0",
   "overrides": {
-    "minimatch": "^11.0.28",
-    "tar": "^8.2.2"
+    "minimatch": "^11.0.31",
+    "tar": "^8.2.3"
   }
 }
