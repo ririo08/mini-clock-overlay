@@ -14,15 +14,21 @@
     "typecheck": "nuxt typecheck"
   },
   "devDependencies": {
-    "@nuxt/devtools": "latest",
-    "@nuxt/eslint": "^1.15.2",
-    "@nuxt/ui": "^4.6.1",
+    "@nuxt/devtools": "^4.4.0",
+    "@nuxt/eslint": "^1.17.0",
+    "@nuxt/ui": "^4.13.3",
     "@nuxtjs/google-fonts": "^3.2.0",
-    "@vueuse/nuxt": "^14.2.1",
-    "eslint-plugin-command": "^3.5.2",
-    "nuxt": "^4.4.2",
-    "tailwindcss": "^4.2.2",
-    "vue-router": "^5.0.4",
-    "vue-tsc": "^3.2.6"
+    "@vueuse/nuxt": "^15.1.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-command": "^4.0.0",
+    "nuxt": "^4.7.1",
+    "tailwindcss": "^4.3.5",
+    "vue-router": "^5.7.7",
+    "vue-tsc": "^3.4.5"
+  },
+  "packageManager": "bun@1.5.0",
+  "overrides": {
+    "minimatch": "^11.0.31",
+    "tar": "^8.2.3"
   }
 }
